@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T07:10:45.355959+00:00",
- "count": 31,
+ "generated_at": "2026-12-25T07:12:56.024435+00:00",
+ "count": 32,
  "items": [
   {
    "id": "hist_6aa3958958",
@@ -456,6 +456,27 @@
    }
   },
   {
+   "id": "hist_1cd4d28bbe",
+   "buyer_id": "buy_4a9665c0c6",
+   "supplier_id": null,
+   "category": "高分子材料",
+   "sector": "Materials",
+   "country": "VNM",
+   "award_date": "2023",
+   "value": {
+    "amount": 1252644881.221,
+    "currency": "USD"
+   },
+   "quantity_kg": 868215254.702,
+   "hs_code": "3902",
+   "product": "PP",
+   "credibility": "A",
+   "source": {
+    "name": "UN Comtrade",
+    "url": "https://comtradeplus.un.org/"
+   }
+  },
+  {
    "id": "hist_6a99b598c1",
    "buyer_id": "buy_4a9665c0c6",
    "supplier_id": null,
@@ -477,18 +498,18 @@
    }
   },
   {
-   "id": "hist_793c37aa98",
+   "id": "hist_b028da082f",
    "buyer_id": "buy_4a9665c0c6",
    "supplier_id": null,
    "category": "高分子材料",
    "sector": "Materials",
    "country": "VNM",
-   "award_date": "2022",
+   "award_date": "2023",
    "value": {
-    "amount": 952407019.635,
+    "amount": 764596139.297,
     "currency": "USD"
    },
-   "quantity_kg": 380965985.533,
+   "quantity_kg": 388201561.048,
    "hs_code": "3903",
    "product": "PS/ABS",
    "credibility": "A",
