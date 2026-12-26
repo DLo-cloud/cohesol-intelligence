@@ -1,7 +1,34 @@
 {
- "generated_at": "2026-12-25T07:12:56.024435+00:00",
+ "generated_at": "2026-12-26T04:36:28.158980+00:00",
  "count": 36,
  "items": [
+  {
+   "id": "opp_ted_861196-2026",
+   "title": {
+    "en": "Spain – Bed linen – CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias",
+    "fr": "Espagne – Linge de lit – CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias",
+    "zh": "西班牙 – 床上用品 – CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias"
+   },
+   "buyer_id": "buy_a5ed573706",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "category": "酒店布草",
+   "product_code": "LIN",
+   "products": [
+    "酒店布草"
+   ],
+   "status": "Tender",
+   "deadline": "2026-12-25",
+   "published_at": "2026-12-11",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/861196-2026"
+   }
+  },
   {
    "id": "opp_ted_856051-2026",
    "title": {
@@ -20,7 +47,7 @@
    "status": "Tender",
    "deadline": "2027-01-20",
    "published_at": "2026-12-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -47,7 +74,7 @@
    "status": "Tender",
    "deadline": "2027-01-18",
    "published_at": "2026-11-27",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -74,7 +101,7 @@
    "status": "Tender",
    "deadline": "2027-01-08",
    "published_at": "2026-11-26",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -101,7 +128,7 @@
    "status": "Tender",
    "deadline": "2026-12-26",
    "published_at": "2026-11-25",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -128,7 +155,7 @@
    "status": "Tender",
    "deadline": "2026-12-30",
    "published_at": "2026-11-24",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -138,30 +165,111 @@
    }
   },
   {
-   "id": "opp_ted_815021-2026",
+   "id": "opp_ted_629329-2026",
    "title": {
-    "en": "France – Linen – Acquisition de linge de maison",
-    "fr": "France – Linge – Acquisition de linge de maison",
-    "zh": "法國 – 家居布品 – 購買家居布品"
+    "en": "Spain – Furniture – Equipamiento Y Mobiliario Nueva Sala Vip. Aeropuerto De Alicante-Elche Miguel Hernández",
+    "fr": "Espagne – Mobilier – Equipamiento Y Mobiliario Nueva Sala Vip. Aeropuerto De Alicante-Elche Miguel Hernández",
+    "zh": "西班牙 – 家具 – 新貴賓室設備與家具。阿利坎特-埃爾切米格爾·埃爾南德斯機場"
    },
-   "buyer_id": "buy_e4d3b8a010",
-   "country": "FRA",
+   "buyer_id": "buy_3d25276666",
+   "country": "ESP",
    "sector": "Hospitality",
-   "category": "酒店布草",
-   "product_code": "LIN",
+   "category": "傢俬",
+   "product_code": "FFE",
    "products": [
-    "酒店布草"
+    "傢俬"
    ],
    "status": "Tender",
-   "deadline": "2026-11-30",
-   "published_at": "2026-11-24",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "deadline": "2026-10-13",
+   "published_at": "2026-09-14",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/815021-2026"
+    "url": "https://ted.europa.eu/en/notice/629329-2026"
+   }
+  },
+  {
+   "id": "opp_ted_629526-2026",
+   "title": {
+    "en": "France – Furniture – Fourniture de mobilier - réaménagement de la bibliothèque universitaire Belle-Beille - Université d'Angers",
+    "fr": "France – Mobilier – Fourniture de mobilier - réaménagement de la bibliothèque universitaire Belle-Beille - Université d'Angers",
+    "zh": "法國 – 家具 – 家具供應 – 貝勒貝勒大學圖書館整修 – 昂熱大學"
+   },
+   "buyer_id": "buy_a7388d3a6c",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "category": "傢俬",
+   "product_code": "FFE",
+   "products": [
+    "傢俬"
+   ],
+   "status": "Tender",
+   "deadline": "2026-10-15",
+   "published_at": "2026-09-14",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/629526-2026"
+   }
+  },
+  {
+   "id": "opp_ted_628872-2026",
+   "title": {
+    "en": "Spain – Office furniture – Contrato basado en el Acuerdo Marco 01/2024 para el suministro de mobiliario de despacho y complementario, de archivo, de bibliotecas, mamparas, clínico y geriátrico, y de laboratorio.(2024/51). Suministro e Instalación de Mobiliario de Oficina para el nuevo edificio administrativo de oficinas de Adif, en la Estación de San Cristóbal en A Coruña.",
+    "fr": "Espagne – Mobilier de bureau – Contrato basado en el Acuerdo Marco 01/2024 para el suministro de mobiliario de despacho y complementario, de archivo, de bibliotecas, mamparas, clínico y geriátrico, y de laboratorio.(2024/51). Suministro e Instalación de Mobiliario de Oficina para el nuevo edificio administrativo de oficinas de Adif, en la Estación de San Cristóbal en A Coruña.",
+    "zh": "西班牙 – 辦公家具 – 根據 2024 年第 01 號框架協議簽訂的合約，供應辦公家具及配套家具、檔案室家具、圖書館家具、隔屏、醫療及老年照護家具，以及實驗室家具。(2024/51)。為位於拉科魯尼亞聖克里斯托瓦爾車站的 Adif 新行政辦公大樓提供辦公傢俱的供應與安裝服務。"
+   },
+   "buyer_id": "buy_e45c7e4834",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "category": "傢俬",
+   "product_code": "FFE",
+   "products": [
+    "傢俬"
+   ],
+   "status": "Tender",
+   "deadline": "2026-10-01",
+   "published_at": "2026-09-11",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/628872-2026"
+   }
+  },
+  {
+   "id": "opp_ted_622867-2026",
+   "title": {
+    "en": "France – School furniture – Acquisition de mobilier scolaire-.",
+    "fr": "France – Mobilier scolaire – Acquisition de mobilier scolaire-.",
+    "zh": "法國 – 學校傢俱 – 學校傢俱採購。"
+   },
+   "buyer_id": "buy_930845a34f",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "category": "傢俬",
+   "product_code": "FFE",
+   "products": [
+    "傢俬"
+   ],
+   "status": "Tender",
+   "deadline": "2026-10-12",
+   "published_at": "2026-09-10",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/622867-2026"
    }
   },
   {
@@ -182,7 +290,7 @@
    "status": "Tender",
    "deadline": "2026-09-14",
    "published_at": "2026-09-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -209,121 +317,13 @@
    "status": "Tender",
    "deadline": "2026-10-16",
    "published_at": "2026-09-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/619649-2026"
-   }
-  },
-  {
-   "id": "opp_ted_619796-2026",
-   "title": {
-    "en": "France – Specialist soft furnishings – 26MC0296AOO - ACQUISITION DE TISSUS IGNIFUGES ET PRESTATIONS DE CONFECTION Il s'agit de prestations portant sur l'acquisition de tissus ignifugés avec ou sans prestations de confection pour la Mairie de Toulouse et Toulouse Métropole",
-    "fr": "France – Tissus spéciaux d'ameublement – 26MC0296AOO - ACQUISITION DE TISSUS IGNIFUGES ET PRESTATIONS DE CONFECTION Il s'agit de prestations portant sur l'acquisition de tissus ignifugés avec ou sans prestations de confection pour la Mairie de Toulouse et Toulouse Métropole",
-    "zh": "法國 – 軟裝飾品專家 – 26MC0296AOO - 阻燃織物採購及加工服務 本案涉及為土魯斯市政府及土魯斯大都會採購阻燃織物，並提供加工服務（可選）"
-   },
-   "buyer_id": "buy_7feb88ed40",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "category": "傢俬",
-   "product_code": "FFE",
-   "products": [
-    "傢俬"
-   ],
-   "status": "Tender",
-   "deadline": "2026-10-08",
-   "published_at": "2026-09-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/619796-2026"
-   }
-  },
-  {
-   "id": "opp_ted_619908-2026",
-   "title": {
-    "en": "France – Teaching supplies – ACQUISITION DE FOURNITURES ET DE MANUELS SCOLAIRES DESTINÉS A LA COMMUNE DE SAINT-MÉDARD-EN-JALLES",
-    "fr": "France – Fournitures scolaires – ACQUISITION DE FOURNITURES ET DE MANUELS SCOLAIRES DESTINÉS A LA COMMUNE DE SAINT-MÉDARD-EN-JALLES",
-    "zh": "法國 – 教學用品 – 為聖梅達爾昂雅勒鎮採購教學用品和教科書"
-   },
-   "buyer_id": "buy_f2e6547a7b",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "category": "傢俬",
-   "product_code": "FFE",
-   "products": [
-    "傢俬"
-   ],
-   "status": "Tender",
-   "deadline": "2026-10-09",
-   "published_at": "2026-09-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/619908-2026"
-   }
-  },
-  {
-   "id": "opp_ted_621795-2026",
-   "title": {
-    "en": "France – Archive shelving – PRESTATIONS DE FOURNITURE, D'INSTALLATION, MISE EN SERVICE ET DE REEMPLOI DE RAYONNAGES POUR LES ARCHIVES AUDIOVISUELLES DE L'INA",
-    "fr": "France – Rayonnages d'archives – PRESTATIONS DE FOURNITURE, D'INSTALLATION, MISE EN SERVICE ET DE REEMPLOI DE RAYONNAGES POUR LES ARCHIVES AUDIOVISUELLES DE L'INA",
-    "zh": "法國 – 檔案庫層架 – 為法國國家視聽檔案館 (INA) 提供視聽檔案庫層架的供應、安裝、調試與再利用服務"
-   },
-   "buyer_id": "buy_2ea666d73a",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "category": "傢俬",
-   "product_code": "FFE",
-   "products": [
-    "傢俬"
-   ],
-   "status": "Tender",
-   "deadline": "2026-10-09",
-   "published_at": "2026-09-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/621795-2026"
-   }
-  },
-  {
-   "id": "opp_ted_622213-2026",
-   "title": {
-    "en": "France – Teaching equipment – ACQUISITION D'EQUIPEMENTS SPECIFIQUES DESTINES A L'EQUIPEMENT D'UN PLATEAU TECHNIQUE PEDAGOGIQUE \"SMART GRID\" AU LYCEE PABLO NERUDA (38)",
-    "fr": "France – Matériel pédagogique – ACQUISITION D'EQUIPEMENTS SPECIFIQUES DESTINES A L'EQUIPEMENT D'UN PLATEAU TECHNIQUE PEDAGOGIQUE \"SMART GRID\" AU LYCEE PABLO NERUDA (38)",
-    "zh": "法國 – 教學設備 – 為帕布洛·聶魯達中學 (LYCEE PABLO NERUDA) (38) 的「智慧電網」教學技術平台採購專用設備"
-   },
-   "buyer_id": "buy_086f6b1ce1",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "category": "傢俬",
-   "product_code": "FFE",
-   "products": [
-    "傢俬"
-   ],
-   "status": "Tender",
-   "deadline": "2026-10-30",
-   "published_at": "2026-09-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/622213-2026"
    }
   },
   {
@@ -344,7 +344,7 @@
    "status": "Tender",
    "deadline": "2026-12-09",
    "published_at": "2026-11-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -371,7 +371,7 @@
    "status": "Tender",
    "deadline": "2026-12-11",
    "published_at": "2026-11-05",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -398,7 +398,7 @@
    "status": "Tender",
    "deadline": "2026-12-07",
    "published_at": "2026-11-05",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -425,7 +425,7 @@
    "status": "Tender",
    "deadline": "2026-11-02",
    "published_at": "2026-11-02",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -452,7 +452,7 @@
    "status": "Tender",
    "deadline": "2026-12-02",
    "published_at": "2026-10-29",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -479,7 +479,7 @@
    "status": "Tender",
    "deadline": "2026-10-28",
    "published_at": "2026-10-27",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -506,7 +506,7 @@
    "status": "Tender",
    "deadline": "2027-01-25",
    "published_at": "2026-12-21",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -533,7 +533,7 @@
    "status": "Tender",
    "deadline": "2027-01-28",
    "published_at": "2026-12-17",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -560,7 +560,7 @@
    "status": "Tender",
    "deadline": "2027-01-18",
    "published_at": "2026-12-17",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -587,7 +587,7 @@
    "status": "Tender",
    "deadline": "2027-01-11",
    "published_at": "2026-12-14",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -614,7 +614,7 @@
    "status": "Tender",
    "deadline": "2027-01-11",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -641,7 +641,7 @@
    "status": "Tender",
    "deadline": "2026-11-23",
    "published_at": "2026-11-09",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -668,7 +668,7 @@
    "status": "Tender",
    "deadline": "2027-02-01",
    "published_at": "2026-12-23",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -695,7 +695,7 @@
    "status": "Tender",
    "deadline": "2027-01-15",
    "published_at": "2026-12-18",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -722,7 +722,7 @@
    "status": "Tender",
    "deadline": "2027-01-07",
    "published_at": "2026-12-04",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -749,7 +749,7 @@
    "status": "Tender",
    "deadline": "2026-12-07",
    "published_at": "2026-12-01",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -776,7 +776,7 @@
    "status": "Tender",
    "deadline": "2027-01-20",
    "published_at": "2026-11-27",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -803,13 +803,94 @@
    "status": "Tender",
    "deadline": "2026-12-18",
    "published_at": "2026-11-18",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/802743-2026"
+   }
+  },
+  {
+   "id": "opp_ted_678956-2026",
+   "title": {
+    "en": "France – Cleaning products – ACCORD-CADRE DE FOURNITURE ET LIVRAISON DE PRODUITS D'ENTRETIEN ET PETITS MATERIELS D'ENTRETIEN",
+    "fr": "France – Produits de nettoyage – ACCORD-CADRE DE FOURNITURE ET LIVRAISON DE PRODUITS D'ENTRETIEN ET PETITS MATERIELS D'ENTRETIEN",
+    "zh": "法國 – 清潔產品 – 清潔產品及小型清潔設備的供應與配送框架協議"
+   },
+   "buyer_id": "buy_f7476d5fb9",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "category": "化妝品原料",
+   "product_code": "COS",
+   "products": [
+    "化妝品原料"
+   ],
+   "status": "Tender",
+   "deadline": "2026-11-02",
+   "published_at": "2026-10-02",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/678956-2026"
+   }
+  },
+  {
+   "id": "opp_ted_680158-2026",
+   "title": {
+    "en": "France – Plastic products – Production de la gamme cosmétique Dax et Terra : fournitures des contenants et fabrication de produits",
+    "fr": "France – Produits en plastique – Production de la gamme cosmétique Dax et Terra : fournitures des contenants et fabrication de produits",
+    "zh": "法國 – 塑膠產品 – Dax 與 Terra 系列化妝品的生產：容器的供應與產品的製造"
+   },
+   "buyer_id": "buy_3de752276b",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "category": "化妝品原料",
+   "product_code": "COS",
+   "products": [
+    "化妝品原料"
+   ],
+   "status": "Tender",
+   "deadline": "2026-11-03",
+   "published_at": "2026-10-02",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/680158-2026"
+   }
+  },
+  {
+   "id": "opp_ted_676223-2026",
+   "title": {
+    "en": "Spain – Personal care products – Contrato mixto de suministro de material de higiene y mantenimiento de unidades femeninas, bacteriostáticos, ambientadores y alfombras para Asepeyo",
+    "fr": "Espagne – Produits de soins personnels – Contrato mixto de suministro de material de higiene y mantenimiento de unidades femeninas, bacteriostáticos, ambientadores y alfombras para Asepeyo",
+    "zh": "西班牙 – 個人護理產品 – 為 Asepeyo 提供衛生用品、女性用品、抑菌劑、空氣清新劑和地毯的混合供應合約"
+   },
+   "buyer_id": "buy_f9f785c1c4",
+   "country": "ESP",
+   "sector": "Cosmetic Ingredients",
+   "category": "化妝品原料",
+   "product_code": "COS",
+   "products": [
+    "化妝品原料"
+   ],
+   "status": "Tender",
+   "deadline": "2026-11-02",
+   "published_at": "2026-10-01",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/676223-2026"
    }
   },
   {
@@ -830,7 +911,7 @@
    "status": "Tender",
    "deadline": "2026-10-30",
    "published_at": "2026-09-30",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -857,7 +938,7 @@
    "status": "Tender",
    "deadline": "2026-10-29",
    "published_at": "2026-09-30",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -884,94 +965,13 @@
    "status": "Tender",
    "deadline": "2026-10-29",
    "published_at": "2026-09-30",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
+   "collected_at": "2026-12-26T04:36:28.158980+00:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/672029-2026"
-   }
-  },
-  {
-   "id": "opp_ted_674130-2026",
-   "title": {
-    "en": "France – Paper hand towels – Fourniture et livraison de produits d'essuyage des mains et des surfaces pour le GHT Atlantique 17",
-    "fr": "France – Essuie-mains en papier – Fourniture et livraison de produits d'essuyage des mains et des surfaces pour le GHT Atlantique 17",
-    "zh": "法國 – 紙製擦手紙 – 為 GHT Atlantique 17 提供並交付擦手紙與表面擦拭紙"
-   },
-   "buyer_id": "buy_3b900b854d",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "category": "化妝品原料",
-   "product_code": "COS",
-   "products": [
-    "化妝品原料"
-   ],
-   "status": "Tender",
-   "deadline": "2026-10-29",
-   "published_at": "2026-09-30",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/674130-2026"
-   }
-  },
-  {
-   "id": "opp_ted_667376-2026",
-   "title": {
-    "en": "France – Brooms and brushes and other articles for household cleaning – Fourniture de produits et petits matériels d’entretien",
-    "fr": "France – Balais et brosses et autres produits de nettoyage ménager – Fourniture de produits et petits matériels d’entretien",
-    "zh": "法國 – 掃帚、刷子及其他家用清潔用品 – 提供清潔用品及小型清潔設備"
-   },
-   "buyer_id": "buy_3d2818fce0",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "category": "化妝品原料",
-   "product_code": "COS",
-   "products": [
-    "化妝品原料"
-   ],
-   "status": "Tender",
-   "deadline": "2026-11-06",
-   "published_at": "2026-09-29",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/667376-2026"
-   }
-  },
-  {
-   "id": "opp_ted_667872-2026",
-   "title": {
-    "en": "Spain – Non-woven fabrics – SUMINISTRO SOSTENIBLE Y RESPETUOSO CON EL MEDIO AMBIENTE, DE BOBINAS DE CAMILLA, PAÑUELOS CELULOSA Y BATA TNT DE PROTECCIÓN DEL HOSPITAL UNIVERSITARIO 12 DE OCTUBRE",
-    "fr": "Espagne – Tissu non-tissé – SUMINISTRO SOSTENIBLE Y RESPETUOSO CON EL MEDIO AMBIENTE, DE BOBINAS DE CAMILLA, PAÑUELOS CELULOSA Y BATA TNT DE PROTECCIÓN DEL HOSPITAL UNIVERSITARIO 12 DE OCTUBRE",
-    "zh": "西班牙 – 無紡布 – 為 12 DE OCTUBRE 大學醫院提供永續且環保的擔架捲布、紙巾和無紡布防護衣"
-   },
-   "buyer_id": "buy_11aeb83a22",
-   "country": "ESP",
-   "sector": "Cosmetic Ingredients",
-   "category": "化妝品原料",
-   "product_code": "COS",
-   "products": [
-    "化妝品原料"
-   ],
-   "status": "Tender",
-   "deadline": "2026-11-10",
-   "published_at": "2026-09-29",
-   "collected_at": "2026-12-25T07:12:56.024435+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/667872-2026"
    }
   }
  ],

@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-25T07:12:56.024435+00:00",
- "count": 61,
+ "generated_at": "2026-12-26T04:36:28.158980+00:00",
+ "count": 63,
  "items": [
+  {
+   "id": "buy_e45c7e4834",
+   "name": "Administrador de Infraestructuras Ferroviarias",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "buy_3d25276666",
+   "name": "Aena. Dirección de Contratación",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
   {
    "id": "buy_d256821322",
    "name": "Agencia Pública Andaluza de Educación",
@@ -10,7 +30,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_911e3c1ab1",
@@ -20,7 +40,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_c443b5054f",
@@ -30,7 +50,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_b780330a74",
@@ -40,7 +60,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_cec3b69ae3",
@@ -50,7 +70,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_f2613d14aa",
@@ -60,7 +80,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_edcef8bd10",
@@ -70,7 +90,17 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "buy_930845a34f",
+   "name": "Communauté Urbaine du Grand Reims",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_c064ae9072",
@@ -80,27 +110,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "buy_3d2818fce0",
-   "name": "Commune de Nanterre",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "buy_f2e6547a7b",
-   "name": "Commune de Saint-Médard-en-Jalles",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_1a96391a86",
@@ -110,7 +120,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_7c390011d4",
@@ -120,7 +130,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_cc72e76d77",
@@ -130,7 +140,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_09448ce6d6",
@@ -140,7 +150,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_289ae67b95",
@@ -150,7 +160,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_1bef51e71d",
@@ -160,7 +170,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_0b257e32a7",
@@ -170,7 +180,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_f1a4add9b9",
@@ -180,7 +190,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_bbfa7bc8d7",
@@ -190,7 +200,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_ce272a46e0",
@@ -200,7 +210,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_b7159a4d35",
@@ -210,7 +220,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_aee2c8e72a",
@@ -220,7 +230,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_dd5d8fed8b",
@@ -230,7 +240,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_ffd2f8ca82",
@@ -240,7 +250,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_3027a85f83",
@@ -250,7 +260,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_7f19be0430",
@@ -260,7 +270,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_39eeba8059",
@@ -270,7 +280,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_c3c11c0110",
@@ -280,7 +290,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_30085c289e",
@@ -290,7 +300,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_4a945e8e6e",
@@ -300,17 +310,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "buy_3b900b854d",
-   "name": "GROUPE HOSPITALIER DE LA ROCHELLE-RE-AUNIS",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_cbfbe915df",
@@ -320,7 +320,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_944407874b",
@@ -330,7 +330,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_2da189bc52",
@@ -340,17 +340,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "buy_2ea666d73a",
-   "name": "Institut National Audiovisuel - INA",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_7288584a88",
@@ -360,7 +350,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_a1646d28d5",
@@ -370,17 +360,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
-  },
-  {
-   "id": "buy_086f6b1ce1",
-   "name": "Lycee Des Metiers Pablo Neruda",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_9a507dfb51",
@@ -390,7 +370,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_dcd1f9e957",
@@ -400,7 +380,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_31f8d2fbb4",
@@ -410,7 +390,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_2dbed176ef",
@@ -420,7 +400,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_d12b422ac2",
@@ -430,7 +410,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_af4b279956",
@@ -440,17 +420,37 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
-   "id": "buy_11aeb83a22",
-   "name": "SERVICIO MADRILEÑO DE SALUD-HOSPITAL UNIVERSITARIO 12 DE OCTUBRE",
+   "id": "buy_a7388d3a6c",
+   "name": "Rectorat de la région académique Pays de la Loire",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "buy_a5ed573706",
+   "name": "Servicio de Salud - Servicios Centrales",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "buy_f9f785c1c4",
+   "name": "Subdirección General Económica de ASEPEYO. Mutua Colaboradora con la Seguridad Social. num. 151",
    "country": "ESP",
    "sector": "Cosmetic Ingredients",
    "type": "public",
    "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_25c78c5135",
@@ -460,7 +460,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_7feb88ed40",
@@ -470,7 +470,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_274b45c698",
@@ -480,7 +480,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_bd11766f77",
@@ -490,7 +490,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_fcccff6104",
@@ -500,7 +500,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_cd84305247",
@@ -510,7 +510,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_4a9665c0c6",
@@ -520,7 +520,7 @@
    "type": "aggregate",
    "source": "UN Comtrade",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_e36bedaa48",
@@ -530,7 +530,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_3249dda36b",
@@ -540,7 +540,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_e4d3b8a010",
@@ -550,7 +550,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_caf4dc433c",
@@ -560,7 +560,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_7816ff66a8",
@@ -570,7 +570,17 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "buy_3de752276b",
+   "name": "Ville de Dax",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_e4fff49b72",
@@ -580,7 +590,17 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
+  },
+  {
+   "id": "buy_f7476d5fb9",
+   "name": "Ville de Mauguio",
+   "country": "FRA",
+   "sector": "Cosmetic Ingredients",
+   "type": "public",
+   "source": "TED (EU)",
+   "first_seen": "2026-12-26",
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_c17193e9aa",
@@ -590,7 +610,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_b7cd6e0cb5",
@@ -600,7 +620,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   },
   {
    "id": "buy_3530fcb746",
@@ -610,7 +630,7 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-25"
+   "last_seen": "2026-12-26"
   }
  ],
  "note": "Real public data only (TED EU / UN Comtrade). Unknown fields are null; nothing fabricated."
