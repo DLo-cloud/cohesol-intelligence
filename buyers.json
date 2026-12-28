@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-29T00:28:32.915743+08:00",
- "count": 63,
+ "generated_at": "2026-12-29T00:32:52.446039+08:00",
+ "count": 50,
  "items": [
   {
    "id": "buy_d256821322",
@@ -40,26 +40,6 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_d0d1ff7889",
-   "name": "COMMUNAUTE D'AGGLOMERATION DU PAYS DE SAINT-OMER",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_af3a4cdf83",
-   "name": "CONSEIL DEPARTEMENTAL DU VAR",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-29",
    "last_seen": "2026-12-29"
   },
   {
@@ -123,16 +103,6 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "buy_3d2818fce0",
-   "name": "Commune de Nanterre",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "buy_1a96391a86",
    "name": "Commune de Viriat",
    "country": "FRA",
@@ -160,16 +130,6 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_59084d2a1e",
-   "name": "Conseil départemental de la Haute-Garonne",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
   },
   {
@@ -303,16 +263,6 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "buy_7b90a445df",
-   "name": "GCS UniHA",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "buy_cbfbe915df",
    "name": "HOPITAL NORD FRANCHE-COMTE",
    "country": "FRA",
@@ -320,16 +270,6 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_33e37b931f",
-   "name": "Hospital Universitario Infanta Leonor",
-   "country": "ESP",
-   "sector": "Materials",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
   },
   {
@@ -363,16 +303,6 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "buy_8d60c6e511",
-   "name": "Lycée Professionnel Emile Zola",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "buy_dcd1f9e957",
    "name": "Mairie de Cannes",
    "country": "FRA",
@@ -393,16 +323,6 @@
    "last_seen": "2026-12-29"
   },
   {
-   "id": "buy_0520b176b8",
-   "name": "Mairie du Blanc Mesnil",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
-  },
-  {
    "id": "buy_2dbed176ef",
    "name": "Mancomunitat DeltaGestió",
    "country": "ESP",
@@ -410,26 +330,6 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_d12b422ac2",
-   "name": "Monnaie de Paris",
-   "country": "FRA",
-   "sector": "Materials",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_4f0caf94ea",
-   "name": "NANTES UNIVERSITE",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
   },
   {
@@ -450,26 +350,6 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_11aeb83a22",
-   "name": "SERVICIO MADRILEÑO DE SALUD-HOSPITAL UNIVERSITARIO 12 DE OCTUBRE",
-   "country": "ESP",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_14387fd28a",
-   "name": "SPL TRIO PYRENEES",
-   "country": "FRA",
-   "sector": "Cosmetic Ingredients",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
   },
   {
@@ -500,16 +380,6 @@
    "type": "public",
    "source": "TED (EU)",
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-29"
-  },
-  {
-   "id": "buy_f738543a75",
-   "name": "UNICANCER ACHATS",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "type": "public",
-   "source": "TED (EU)",
-   "first_seen": "2026-12-27",
    "last_seen": "2026-12-29"
   },
   {
