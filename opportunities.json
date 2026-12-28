@@ -1,35 +1,7 @@
 {
- "generated_at": "2026-12-27T23:59:52.754091+00:00",
+ "generated_at": "2026-12-29T00:28:32.915743+08:00",
  "count": 36,
  "items": [
-  {
-   "id": "opp_ted_877540-2026",
-   "title": {
-    "en": "Spain – Bed linen – CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias",
-    "fr": "Espagne – Linge de lit – CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias",
-    "zh": "西班牙 – 床上用品 – CCompras_Acuerdo Marco para el suministro de lencería hospitalaria y ropa de paciente con destino a los centros del Servicio de Salud del Principado de Asturias"
-   },
-   "buyer_id": "buy_a5ed573706",
-   "country": "ESP",
-   "sector": "Hospitality",
-   "category": "酒店布草",
-   "product_code": "LIN",
-   "products": [
-    "酒店布草"
-   ],
-   "status": "Tender",
-   "expired": false,
-   "deadline": "2026-12-28",
-   "published_at": "2026-12-17",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/877540-2026"
-   }
-  },
   {
    "id": "opp_ted_814833-2026",
    "title": {
@@ -49,7 +21,7 @@
    "expired": false,
    "deadline": "2026-12-30",
    "published_at": "2026-11-24",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -77,7 +49,7 @@
    "expired": false,
    "deadline": "2027-01-04",
    "published_at": "2026-11-23",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -105,7 +77,7 @@
    "expired": false,
    "deadline": "2027-01-07",
    "published_at": "2026-12-04",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -133,7 +105,7 @@
    "expired": false,
    "deadline": "2027-01-08",
    "published_at": "2026-11-26",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -161,7 +133,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-02",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -189,7 +161,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -217,7 +189,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -245,7 +217,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-14",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -273,7 +245,7 @@
    "expired": false,
    "deadline": "2027-01-13",
    "published_at": "2026-11-30",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -301,7 +273,7 @@
    "expired": false,
    "deadline": "2027-01-14",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -329,7 +301,7 @@
    "expired": false,
    "deadline": "2027-01-15",
    "published_at": "2026-11-20",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -357,7 +329,7 @@
    "expired": false,
    "deadline": "2027-01-15",
    "published_at": "2026-12-18",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -385,7 +357,7 @@
    "expired": false,
    "deadline": "2027-01-18",
    "published_at": "2026-11-27",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -413,7 +385,7 @@
    "expired": false,
    "deadline": "2027-01-18",
    "published_at": "2026-11-25",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -441,7 +413,7 @@
    "expired": false,
    "deadline": "2027-01-18",
    "published_at": "2026-12-17",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -469,7 +441,7 @@
    "expired": false,
    "deadline": "2027-01-20",
    "published_at": "2026-12-09",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -497,13 +469,41 @@
    "expired": false,
    "deadline": "2027-01-20",
    "published_at": "2026-11-27",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/827554-2026"
+   }
+  },
+  {
+   "id": "opp_ted_864573-2026",
+   "title": {
+    "en": "France – Curtains, drapes, valances and textile blinds – Marché 2026-01 - Fourniture et pose de rideaux, voilages, stores, films et tringles",
+    "fr": "France – Rideaux, tentures, lambrequins et stores en textile – Marché 2026-01 - Fourniture et pose de rideaux, voilages, stores, films et tringles",
+    "zh": "法國 – 窗簾、帷幔、窗簾幔與布質百葉窗 – 2026 年 1 月採購案 – 窗簾、薄紗窗簾、百葉窗、薄膜與窗簾桿的供應與安裝"
+   },
+   "buyer_id": "buy_5bce8dbcb7",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "category": "酒店布草",
+   "product_code": "LIN",
+   "products": [
+    "酒店布草"
+   ],
+   "status": "Tender",
+   "expired": false,
+   "deadline": "2027-01-21",
+   "published_at": "2026-12-14",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/864573-2026"
    }
   },
   {
@@ -525,7 +525,7 @@
    "expired": false,
    "deadline": "2027-01-25",
    "published_at": "2026-12-21",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -553,7 +553,7 @@
    "expired": false,
    "deadline": "2027-01-28",
    "published_at": "2026-12-17",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -581,13 +581,41 @@
    "expired": false,
    "deadline": "2027-02-01",
    "published_at": "2026-12-23",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/897719-2026"
+   }
+  },
+  {
+   "id": "opp_ted_903729-2026",
+   "title": {
+    "en": "France – Sanitary ware – Fourniture et pose de sanitaires publics",
+    "fr": "France – Appareils sanitaires – Fourniture et pose de sanitaires publics",
+    "zh": "法國 – 衛浴設備 – 公共衛浴設備的供應與安裝"
+   },
+   "buyer_id": "buy_cd84305247",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "category": "衛浴",
+   "product_code": "SAN",
+   "products": [
+    "衛浴"
+   ],
+   "status": "Tender",
+   "expired": false,
+   "deadline": "2027-02-10",
+   "published_at": "2026-12-28",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/903729-2026"
    }
   },
   {
@@ -609,7 +637,7 @@
    "expired": true,
    "deadline": "2026-10-05",
    "published_at": "2026-07-10",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -637,7 +665,7 @@
    "expired": true,
    "deadline": "2026-10-02",
    "published_at": "2026-07-20",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -665,7 +693,7 @@
    "expired": true,
    "deadline": "2026-10-01",
    "published_at": "2026-07-02",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -693,13 +721,41 @@
    "expired": true,
    "deadline": "2026-09-24",
    "published_at": "2026-07-07",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/466192-2026"
+   }
+  },
+  {
+   "id": "opp_ted_506576-2026",
+   "title": {
+    "en": "France – Office furniture – Fourniture de mobiliers et matériels de bureau destinés à favoriser le maintien dans l'emploi des agents du Conseil Départemental du Var en situation de handicap et prestations de réparations accessoires",
+    "fr": "France – Mobilier de bureau – Fourniture de mobiliers et matériels de bureau destinés à favoriser le maintien dans l'emploi des agents du Conseil Départemental du Var en situation de handicap et prestations de réparations accessoires",
+    "zh": "法國 – 辦公家具 – 為協助瓦爾省議會身心障礙員工持續就業而提供的辦公家具與設備，以及附屬維修服務"
+   },
+   "buyer_id": "buy_af3a4cdf83",
+   "country": "FRA",
+   "sector": "Hospitality",
+   "category": "傢俬",
+   "product_code": "FFE",
+   "products": [
+    "傢俬"
+   ],
+   "status": "Closed",
+   "expired": true,
+   "deadline": "2026-09-24",
+   "published_at": "2026-07-22",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/506576-2026"
    }
   },
   {
@@ -721,69 +777,13 @@
    "expired": true,
    "deadline": "2026-09-22",
    "published_at": "2026-07-20",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/500501-2026"
-   }
-  },
-  {
-   "id": "opp_ted_481839-2026",
-   "title": {
-    "en": "France – Museum construction work – Construction du musée de Saint-Gilles",
-    "fr": "France – Travaux de construction de musées – Construction du musée de Saint-Gilles",
-    "zh": "法國 – 博物館建設工程 – 聖吉勒博物館建設工程"
-   },
-   "buyer_id": "buy_83df55e37d",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "category": "傢俬",
-   "product_code": "FFE",
-   "products": [
-    "傢俬"
-   ],
-   "status": "Closed",
-   "expired": true,
-   "deadline": "2026-09-18",
-   "published_at": "2026-07-13",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/481839-2026"
-   }
-  },
-  {
-   "id": "opp_ted_774962-2026",
-   "title": {
-    "en": "Spain – Plumbing materials – Suministro de materiales para instalaciones de fontanería, saneamiento y equipamiento de cocina, destinados a la reparación y mantenimiento de las viviendas, locales y edificios titularidad de la Agencia de Vivienda Social.",
-    "fr": "Espagne – Matériel de plomberie – Suministro de materiales para instalaciones de fontanería, saneamiento y equipamiento de cocina, destinados a la reparación y mantenimiento de las viviendas, locales y edificios titularidad de la Agencia de Vivienda Social.",
-    "zh": "西班牙 – 水管材料 – 提供用於維修和保養社會住宅機構所擁有住宅、場所和建築物的衛生設備、廚房設備及水管設施材料。"
-   },
-   "buyer_id": "buy_1a1188decf",
-   "country": "ESP",
-   "sector": "Hospitality",
-   "category": "衛浴",
-   "product_code": "SAN",
-   "products": [
-    "衛浴"
-   ],
-   "status": "Closed",
-   "expired": true,
-   "deadline": "2026-12-09",
-   "published_at": "2026-11-06",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/774962-2026"
    }
   },
   {
@@ -805,7 +805,7 @@
    "expired": true,
    "deadline": "2026-12-18",
    "published_at": "2026-11-18",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -833,7 +833,7 @@
    "expired": true,
    "deadline": "2026-12-14",
    "published_at": "2026-11-12",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -861,7 +861,7 @@
    "expired": true,
    "deadline": "2026-11-10",
    "published_at": "2026-09-29",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -889,7 +889,7 @@
    "expired": true,
    "deadline": "2026-11-06",
    "published_at": "2026-09-29",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -917,7 +917,7 @@
    "expired": true,
    "deadline": "2026-11-02",
    "published_at": "2026-09-15",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -945,7 +945,7 @@
    "expired": true,
    "deadline": "2026-10-28",
    "published_at": "2026-09-28",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -973,7 +973,7 @@
    "expired": true,
    "deadline": "2026-10-26",
    "published_at": "2026-09-28",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -1001,7 +1001,7 @@
    "expired": true,
    "deadline": "2026-10-23",
    "published_at": "2026-08-27",
-   "collected_at": "2026-12-27T23:59:52.754091+00:00",
+   "collected_at": "2026-12-29T00:28:32.915743+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,

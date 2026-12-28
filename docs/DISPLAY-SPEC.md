@@ -6,6 +6,12 @@
 ## 排序（數據層已做好，前端唔使再排）
 - 新鮮（未截標）排最前，按截標日由近至遠
 - 已截止排後面作歷史記錄
+- ⚠️ 2026-12-29 核實：前端預設「Earliest deadline」純按截標日升序，
+  會將 Closed 排返最前，覆蓋數據層次序——預設必須跟 JSON 原次序
+  （或先 Tender 後 Closed），唔好用純截標日升序做預設
+- 「Open opportunities」統計只計 Tender，唔好計埋 Closed
+  （2026-12-29 頁面顯示 36，實際未截止只有 21）
+- generated_at 已改香港時間 +08:00，頁面日期直接顯示即可
 
 ## 狀態欄位
 - `status: "Tender"`、`expired: false` → 未截標，正常顏色
