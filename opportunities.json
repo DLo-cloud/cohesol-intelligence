@@ -1,35 +1,7 @@
 {
- "generated_at": "2026-12-30T07:57:52.658959+08:00",
+ "generated_at": "2026-12-31T07:51:52.746680+08:00",
  "count": 22,
  "items": [
-  {
-   "id": "opp_ted_814833-2026",
-   "title": {
-    "en": "Spain – Interior blinds – Contratación del suministro y reparación de estores enrollables para los Centros de FREMAP, Mutua Colaboradora con la Seguridad Social nº 61",
-    "fr": "Espagne – Stores d'intérieur – Contratación del suministro y reparación de estores enrollables para los Centros de FREMAP, Mutua Colaboradora con la Seguridad Social nº 61",
-    "zh": "西班牙 – 室內捲簾 – 為西班牙社會保障合作互助協會 (Mutua Colaboradora con la Seguridad Social) 第 61 號的 FREMAP 中心提供捲簾供應與維修服務"
-   },
-   "buyer_id": "buy_b7159a4d35",
-   "country": "ESP",
-   "sector": "Hospitality",
-   "category": "酒店布草",
-   "product_code": "LIN",
-   "products": [
-    "酒店布草"
-   ],
-   "status": "Tender",
-   "expired": false,
-   "deadline": "2026-12-30",
-   "published_at": "2026-11-24",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/814833-2026"
-   }
-  },
   {
    "id": "opp_ted_811006-2026",
    "title": {
@@ -49,7 +21,7 @@
    "expired": false,
    "deadline": "2027-01-04",
    "published_at": "2026-11-23",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -77,7 +49,7 @@
    "expired": false,
    "deadline": "2027-01-07",
    "published_at": "2026-12-04",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -105,7 +77,7 @@
    "expired": false,
    "deadline": "2027-01-08",
    "published_at": "2026-11-26",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -133,7 +105,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-02",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -161,7 +133,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -189,7 +161,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -217,7 +189,7 @@
    "expired": false,
    "deadline": "2027-01-11",
    "published_at": "2026-12-14",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -245,7 +217,7 @@
    "expired": false,
    "deadline": "2027-01-13",
    "published_at": "2026-11-30",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -273,7 +245,7 @@
    "expired": false,
    "deadline": "2027-01-14",
    "published_at": "2026-12-11",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -301,7 +273,7 @@
    "expired": false,
    "deadline": "2027-01-15",
    "published_at": "2026-11-20",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -329,7 +301,7 @@
    "expired": false,
    "deadline": "2027-01-15",
    "published_at": "2026-12-18",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -357,7 +329,7 @@
    "expired": false,
    "deadline": "2027-01-18",
    "published_at": "2026-11-27",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -385,7 +357,7 @@
    "expired": false,
    "deadline": "2027-01-18",
    "published_at": "2026-11-25",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -413,7 +385,7 @@
    "expired": false,
    "deadline": "2027-01-18",
    "published_at": "2026-12-17",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -441,7 +413,7 @@
    "expired": false,
    "deadline": "2027-01-20",
    "published_at": "2026-12-09",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -469,7 +441,7 @@
    "expired": false,
    "deadline": "2027-01-20",
    "published_at": "2026-11-27",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -497,13 +469,41 @@
    "expired": false,
    "deadline": "2027-01-21",
    "published_at": "2026-12-14",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/864573-2026"
+   }
+  },
+  {
+   "id": "opp_ted_895934-2026",
+   "title": {
+    "en": "Portugal – Hospital linen – ICP20270044-ROUPAS CONFECIONADAS E ARTIGOS PARA USO DOMESTICO",
+    "fr": "Portugal – Linge d'hôpital – ICP20270044-ROUPAS CONFECIONADAS E ARTIGOS PARA USO DOMESTICO",
+    "zh": "葡萄牙 – 醫院用布 – ICP20270044-ROUPAS CONFECIONADAS E ARTIGOS PARA USO DOMESTICO"
+   },
+   "buyer_id": "buy_22dfcceef9",
+   "country": "PRT",
+   "sector": "Hospitality",
+   "category": "酒店布草",
+   "product_code": "LIN",
+   "products": [
+    "酒店布草"
+   ],
+   "status": "Tender",
+   "expired": false,
+   "deadline": "2027-01-23",
+   "published_at": "2026-12-23",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/895934-2026"
    }
   },
   {
@@ -525,13 +525,41 @@
    "expired": false,
    "deadline": "2027-01-25",
    "published_at": "2026-12-21",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/886460-2026"
+   }
+  },
+  {
+   "id": "opp_ted_909462-2026",
+   "title": {
+    "en": "Spain – Exhibition equipment – Contratación, por lotes, de los suministros, trabajos y servicios necesarios para el montaje, acondicionamiento, puesta en funcionamiento y desmontaje del recinto ferial del Palma International Boat Show 2027 (PIBS 2027)",
+    "fr": "Espagne – Équipements d'exposition – Contratación, por lotes, de los suministros, trabajos y servicios necesarios para el montaje, acondicionamiento, puesta en funcionamiento y desmontaje del recinto ferial del Palma International Boat Show 2027 (PIBS 2027)",
+    "zh": "西班牙 – 展覽設備 – 2027 年帕爾馬國際遊艇展 (PIBS 2027) 展館搭建、佈置、運作及拆卸所需之用品、工程與服務的分批採購"
+   },
+   "buyer_id": "buy_7856bbce9c",
+   "country": "ESP",
+   "sector": "Hospitality",
+   "category": "衛浴",
+   "product_code": "SAN",
+   "products": [
+    "衛浴"
+   ],
+   "status": "Tender",
+   "expired": false,
+   "deadline": "2027-01-27",
+   "published_at": "2026-12-30",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
+   "credibility": "A",
+   "value": null,
+   "quantity": null,
+   "source": {
+    "name": "TED (EU Tenders Electronic Daily)",
+    "url": "https://ted.europa.eu/en/notice/909462-2026"
    }
   },
   {
@@ -553,7 +581,7 @@
    "expired": false,
    "deadline": "2027-01-28",
    "published_at": "2026-12-17",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
@@ -581,41 +609,13 @@
    "expired": false,
    "deadline": "2027-02-01",
    "published_at": "2026-12-23",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
+   "collected_at": "2026-12-31T07:51:52.746680+08:00",
    "credibility": "A",
    "value": null,
    "quantity": null,
    "source": {
     "name": "TED (EU Tenders Electronic Daily)",
     "url": "https://ted.europa.eu/en/notice/897719-2026"
-   }
-  },
-  {
-   "id": "opp_ted_903729-2026",
-   "title": {
-    "en": "France – Sanitary ware – Fourniture et pose de sanitaires publics",
-    "fr": "France – Appareils sanitaires – Fourniture et pose de sanitaires publics",
-    "zh": "法國 – 衛浴設備 – 公共衛浴設備的供應與安裝"
-   },
-   "buyer_id": "buy_cd84305247",
-   "country": "FRA",
-   "sector": "Hospitality",
-   "category": "衛浴",
-   "product_code": "SAN",
-   "products": [
-    "衛浴"
-   ],
-   "status": "Tender",
-   "expired": false,
-   "deadline": "2027-02-10",
-   "published_at": "2026-12-28",
-   "collected_at": "2026-12-30T07:57:52.658959+08:00",
-   "credibility": "A",
-   "value": null,
-   "quantity": null,
-   "source": {
-    "name": "TED (EU Tenders Electronic Daily)",
-    "url": "https://ted.europa.eu/en/notice/903729-2026"
    }
   }
  ],
